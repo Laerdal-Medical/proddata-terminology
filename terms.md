@@ -134,7 +134,7 @@ The approved terms for simulation assessment data, shown on the [Data Model Term
 
 ### Assessment result
 
-**Definition.** The completed assessment tool, showing whether each expected action was achieved.
+**Definition.** The completed assessment tool, showing whether each expected action was performed.
 
 **Example.** A completed Creighton evaluation with a score of 19 out of 20.
 
