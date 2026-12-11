@@ -50,7 +50,7 @@ The approved terms for simulation assessment data, shown on the [Data Model Term
 
 **Also known as.** Critical actions (AHA checklists, SSET, vrClinicals); expected behaviours (Creighton CCEI); performance or behavioural indicators.
 
-**Relates to.** Lives in the assessment tool; derived from the learning outcome.
+**Relates to.** Derived from the learning outcome; brought together in the scenario assessment, and judged one by one in the assessment result.
 
 *Data product: Yes (`expected_actions`)*
 
